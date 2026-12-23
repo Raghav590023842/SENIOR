@@ -1,0 +1,6 @@
+*
+!/.gitignore
+!/README.md
+!/app.py
+!/style.css
+!/test_app.py

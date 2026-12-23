@@ -1,0 +1,35 @@
+*{box-sizing:border-box}
+body{margin:0;display:grid;grid-template-columns:226px minmax(0,1fr);background:#f6f5f4;color:#242731;font:16px/1.5 "Segoe UI",system-ui,sans-serif}
+aside{background:#951b29;color:white;min-height:100vh;padding:38px 18px}
+strong,small{display:block;margin-left:14px;letter-spacing:2px}
+strong{font-size:29px;font-weight:900}
+small{font-size:11px;margin-bottom:46px}
+aside a{display:block;padding:13px 14px;margin:6px 0;color:white;text-decoration:none;border-radius:9px}
+aside a:hover,aside button{background:#ffffff18}
+aside .active,aside .active:hover{color:#951b29;background:white;font-weight:650}
+aside form{margin-top:40px;border-top:1px solid #ffffff44;padding-top:20px}
+main{padding:36px 4vw;min-width:0}
+header,form,.cards{display:flex;flex-wrap:wrap;align-items:end;gap:14px}
+header{align-items:center;justify-content:space-between}
+h1,h2,p{margin:0 0 14px}
+h1{font-size:32px;letter-spacing:-1px}
+h2{font-size:21px}
+a{color:#951b29}
+p{color:#646977;font-size:14px;margin:12px 0 20px}
+[role=alert]{background:#ffe3de;color:#872317;padding:15px;border-radius:10px}
+section,article{border:1px solid #e5e1de;border-radius:16px;background:white;padding:24px;margin:20px 0;box-shadow:0 3px 6px #35100804}
+article{flex:1;margin:0;min-width:175px;color:#646977}
+article:last-child{background:#951b29;color:white}
+b{display:block;font-size:29px;margin-top:10px}
+label{font-size:14px;font-weight:600}
+input,select,button{font:inherit;font-size:15px;padding:10px 12px;min-height:45px;border-radius:8px;border:1px solid #cac7c5;background:white;color:inherit}
+label input,label select{display:block;margin-top:6px;max-width:100%}
+input[type=checkbox]{display:inline;accent-color:#951b29;min-height:0}
+button{background:#951b29;color:white;font-weight:650;cursor:pointer;border:none;padding-inline:18px}
+button:hover{background:#721320}
+.scroll{overflow:auto}
+table{border-collapse:collapse;width:100%;white-space:nowrap;font-variant-numeric:tabular-nums;font-size:14px}
+th,td{text-align:left;border-bottom:1px solid #eeeae8;padding:14px 12px}
+th{background:#f7f6f5;font-size:13px}
+td:first-child{font-weight:600}
+@media(max-width:800px){body{display:block}aside{min-height:auto;padding:12px}aside a,aside form{display:inline-block;margin:0;padding:8px;border:0;font-size:14px}small{margin-bottom:12px}main{padding:22px 14px}section{padding:16px}}
